@@ -1,0 +1,16 @@
+{
+  "name": "aieraser",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.26.2",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "start": "turbo run start",
+    "api:dev": "pnpm --filter @aieraser/api dev",
+    "web:dev": "pnpm --filter @aieraser/web dev"
+  },
+  "devDependencies": {
+    "turbo": "^2.11.13"
+  }
+}

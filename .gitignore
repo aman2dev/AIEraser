@@ -1,0 +1,34 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# next
+.next/
+out/
+next-env.d.ts.timestamp
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# runtime data (uploads / outputs)
+data/
+apps/api/data/
+
+# env
+.env
+.env.local
+.env*.local
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
+
+# misc
+*.mp4
+*.mov
+*.webm

@@ -1,0 +1,25 @@
+services:
+  api:
+    build:
+      context: ./apps/api
+    ports:
+      - "8000:8000"
+    environment:
+      - DATA_DIR=/data
+      - MAX_UPLOAD_MB=500
+      - CORS_ORIGINS=http://localhost:3000
+      # - REPLICATE_API_TOKEN=set_me_to_enable_gpu_engine
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./apps/web
+      args:
+        NEXT_PUBLIC_API_URL: http://localhost:8000
+    ports:
+      - "3000:3000"
+    depends_on:
+      - api
+    restart: unless-stopped
